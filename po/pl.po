@@ -6,15 +6,16 @@
 # Tomasz Dominikowski <dominikowski@gmail.com>, 2008.
 # Piotr Drąg <piotrdrag@gmail.com>, 2010-2025.
 # Aviary.pl <community-poland@mozilla.org>, 2008-2025.
+# Gabriel Markowski <gmarkowski62@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: zenity\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/zenity/issues/\n"
-"POT-Creation-Date: 2025-02-16 18:23+0000\n"
-"PO-Revision-Date: 2025-03-02 14:45+0100\n"
-"Last-Translator: Piotr Drąg <piotrdrag@gmail.com>\n"
-"Language-Team: Polish <community-poland@mozilla.org>\n"
+"POT-Creation-Date: 2026-11-26 14:35+0000\n"
+"PO-Revision-Date: 2026-11-30 20:28+0100\n"
+"Last-Translator: Gabriel Markowski <gmarkowski62@gmail.com>\n"
+"Language-Team: Polish <https://l10n.gnome.org/teams/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,11 +23,11 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
 
-#: data/org.gnome.Zenity.desktop.in:3
+#: data/org.gnome.Zenity.desktop.in:2
 msgid "Zenity"
 msgstr "Zenity"
 
-#: data/org.gnome.Zenity.desktop.in:4
+#: data/org.gnome.Zenity.desktop.in:3
 msgid "Display dialog boxes from the command line"
 msgstr "Wyświetlanie okien dialogowych z wiersza poleceń"
 
@@ -34,11 +35,13 @@ msgstr "Wyświetlanie okien dialogowych z wiersza poleceń"
 msgid "Display dialog boxes from shell scripts"
 msgstr "Wyświetla okna dialogowe z poziomu skryptów powłoki"
 
-#: src/calendar.c:90
+#: src/calendar.c:91
+#, c-format
 msgid "Invalid date provided. Falling back to today's date.\n"
 msgstr "Podano nieprawidłową datę. Wracanie do dzisiejszej daty.\n"
 
-#: src/fileselection.c:45
+#: src/fileselection.c:41
+#, c-format
 msgid ""
 "Warning: the --extra-button option for --file-selection is deprecated and "
 "will be removed in a future version of zenity. Ignoring.\n"
@@ -46,19 +49,8 @@ msgstr ""
 "Ostrzeżenie: opcja --extra-button dla --file-selection jest przestarzała "
 "i zostanie usunięta w przyszłej wersji Zenity. Ignorowanie.\n"
 
-#: src/fileselection.c:68 src/progress.c:356 src/zenity.ui:16 src/zenity.ui:54
-#: src/zenity.ui:89 src/zenity.ui:140 src/zenity.ui:178 src/zenity.ui:219
-#: src/zenity.ui:279 src/zenity.ui:386 src/zenity.ui:425 src/zenity.ui:463
-msgid "_OK"
-msgstr "_OK"
-
-#: src/fileselection.c:69 src/progress.c:352 src/zenity.ui:15 src/zenity.ui:53
-#: src/zenity.ui:88 src/zenity.ui:139 src/zenity.ui:218 src/zenity.ui:385
-#: src/zenity.ui:462
-msgid "_Cancel"
-msgstr "_Anuluj"
-
 #: src/main.c:124
+#, c-format
 msgid "You must specify a dialog type. See 'zenity --help' for details\n"
 msgstr ""
 "Należy podać typ okna dialogowego. Polecenie „zenity --help” wyświetli "
@@ -73,159 +65,165 @@ msgid "_Yes"
 msgstr "_Tak"
 
 #: src/notification.c:62
+#, c-format
 msgid "Could not parse message\n"
 msgstr "Nie można przetworzyć wiadomości\n"
 
 #: src/notification.c:140
+#, c-format
 msgid "Could not parse command from stdin\n"
 msgstr "Nie można przetworzyć polecenia ze standardowego wejścia\n"
 
-#: src/option.c:170
+#: src/option.c:171
 msgid "Set the dialog title"
 msgstr "Ustawia tytuł okna dialogowego"
 
-#: src/option.c:171
+#: src/option.c:172
 msgid "TITLE"
 msgstr "TYTUŁ"
 
-#: src/option.c:177
+#: src/option.c:178
 msgid "Set the width"
 msgstr "Ustawia szerokość"
 
-#: src/option.c:178
+#: src/option.c:179
 msgid "WIDTH"
 msgstr "SZEROKOŚĆ"
 
-#: src/option.c:184
+#: src/option.c:185
 msgid "Set the height"
 msgstr "Ustawia wysokość"
 
-#: src/option.c:185
+#: src/option.c:186
 msgid "HEIGHT"
 msgstr "WYSOKOŚĆ"
 
-#: src/option.c:191
+#: src/option.c:192
 msgid "Set dialog timeout in seconds"
 msgstr "Ustawia czas wygasania okna dialogowego (w sekundach)"
 
 #. Timeout for closing the dialog
-#: src/option.c:193
+#: src/option.c:194
 msgid "TIMEOUT"
 msgstr "OGRANICZENIE-CZASU"
 
-#: src/option.c:199
+#: src/option.c:200
 msgid "Set the label of the OK button"
 msgstr "Ustawia etykietę przycisku OK"
 
-#: src/option.c:200 src/option.c:207 src/option.c:214 src/option.c:259
-#: src/option.c:304 src/option.c:311 src/option.c:335 src/option.c:382
-#: src/option.c:491 src/option.c:587 src/option.c:608 src/option.c:625
-#: src/option.c:686 src/option.c:761 src/option.c:768 src/option.c:818
-#: src/option.c:865 src/option.c:1004
+#: src/option.c:201 src/option.c:208 src/option.c:215 src/option.c:267
+#: src/option.c:312 src/option.c:319 src/option.c:343 src/option.c:390
+#: src/option.c:499 src/option.c:595 src/option.c:616 src/option.c:633
+#: src/option.c:694 src/option.c:769 src/option.c:776 src/option.c:826
+#: src/option.c:873 src/option.c:1012 src/option.c:1050
 msgid "TEXT"
 msgstr "TEKST"
 
-#: src/option.c:206
+#: src/option.c:207
 msgid "Set the label of the Cancel button"
 msgstr "Ustawia etykietę przycisku Anuluj"
 
-#: src/option.c:213
+#: src/option.c:214
 msgid "Add an extra button"
 msgstr "Dodaje dodatkowy przycisk"
 
-#: src/option.c:220
+#: src/option.c:221
 msgid "Set the modal hint"
 msgstr "Ustawia okno jako modalne"
 
-#: src/option.c:227 src/option.c:473 src/option.c:569 src/option.c:607
+#: src/option.c:228
+msgid "Set the application identifier (Since: 4.4)"
+msgstr "Ustawia identyfikator aplikacji (Od: 4.4)"
+
+#: src/option.c:235 src/option.c:481 src/option.c:577 src/option.c:615
 msgid "DEPRECATED; does nothing"
 msgstr "PRZESTARZAŁE, nic nie robi"
 
-#: src/option.c:228
+#: src/option.c:236
 msgid "WINDOW"
 msgstr "OKNO"
 
-#: src/option.c:234 src/option.c:241
+#: src/option.c:242 src/option.c:249
 msgid "DEPRECATED; use `--icon`"
 msgstr "PRZESTARZAŁE, należy używać „--icon”"
 
-#: src/option.c:235 src/option.c:242 src/option.c:342 src/option.c:389
-#: src/option.c:594 src/option.c:693 src/option.c:825
+#: src/option.c:243 src/option.c:250 src/option.c:350 src/option.c:397
+#: src/option.c:602 src/option.c:701 src/option.c:833
 msgid "ICON-NAME"
 msgstr "NAZWA-IKONY"
 
-#: src/option.c:251
+#: src/option.c:259
 msgid "Display calendar dialog"
 msgstr "Wyświetla okno dialogowe kalendarza"
 
-#: src/option.c:258 src/option.c:303 src/option.c:334 src/option.c:381
-#: src/option.c:490 src/option.c:624 src/option.c:685 src/option.c:817
-#: src/option.c:864 src/option.c:1003
+#: src/option.c:266 src/option.c:311 src/option.c:342 src/option.c:389
+#: src/option.c:498 src/option.c:632 src/option.c:693 src/option.c:825
+#: src/option.c:872 src/option.c:1011
 msgid "Set the dialog text"
 msgstr "Ustawia tekst w oknie dialogowym"
 
-#: src/option.c:265
+#: src/option.c:273
 msgid "Set the calendar day"
 msgstr "Ustawia dzień w kalendarzu"
 
-#: src/option.c:266
+#: src/option.c:274
 msgid "DAY"
 msgstr "DZIEŃ"
 
-#: src/option.c:272
+#: src/option.c:280
 msgid "Set the calendar month"
 msgstr "Ustawia miesiąc w kalendarzu"
 
-#: src/option.c:273
+#: src/option.c:281
 msgid "MONTH"
 msgstr "MIESIĄC"
 
-#: src/option.c:279
+#: src/option.c:287
 msgid "Set the calendar year"
 msgstr "Ustawia rok w kalendarzu"
 
-#: src/option.c:280
+#: src/option.c:288
 msgid "YEAR"
 msgstr "ROK"
 
-#: src/option.c:286 src/option.c:1017
+#: src/option.c:294 src/option.c:1025
 msgid "Set the format for the returned date"
 msgstr "Ustawia format zwracanej daty"
 
-#: src/option.c:287 src/option.c:1018
+#: src/option.c:295 src/option.c:1026
 msgid "PATTERN"
 msgstr "WZÓR"
 
-#: src/option.c:296
+#: src/option.c:304
 msgid "Display text entry dialog"
 msgstr "Wyświetla okno dialogowe z polem wprowadzania tekstu"
 
-#: src/option.c:310
+#: src/option.c:318
 msgid "Set the entry text"
 msgstr "Ustawia tekst w polu tekstowym"
 
-#: src/option.c:317
+#: src/option.c:325
 msgid "Hide the entry text"
 msgstr "Ukrywa tekst wprowadzany w polu"
 
-#: src/option.c:327
+#: src/option.c:335
 msgid "Display error dialog"
 msgstr "Wyświetla okno dialogowe błędu"
 
-#: src/option.c:341 src/option.c:388 src/option.c:593 src/option.c:692
-#: src/option.c:824
+#: src/option.c:349 src/option.c:396 src/option.c:601 src/option.c:700
+#: src/option.c:832
 msgid "Set the icon name"
 msgstr "Ustawia nazwę ikony"
 
-#: src/option.c:348 src/option.c:395 src/option.c:699 src/option.c:831
+#: src/option.c:356 src/option.c:403 src/option.c:707 src/option.c:839
 msgid "Do not enable text wrapping"
 msgstr "Bez włączania zawijania tekstu"
 
-#: src/option.c:355 src/option.c:402 src/option.c:706 src/option.c:838
+#: src/option.c:363 src/option.c:410 src/option.c:714 src/option.c:846
 msgid "Do not enable Pango markup"
 msgstr "Bez włączania znaczników biblioteki Pango"
 
-#: src/option.c:362 src/option.c:409 src/option.c:720 src/option.c:845
+#: src/option.c:370 src/option.c:417 src/option.c:728 src/option.c:853
 msgid ""
 "Enable ellipsizing in the dialog text. This fixes the high window size with "
 "long texts"
@@ -233,85 +231,85 @@ msgstr ""
 "Włącza skracanie tekstu okna dialogowego. Naprawia to duży rozmiar okna "
 "z długim tekstem"
 
-#: src/option.c:374
+#: src/option.c:382
 msgid "Display info dialog"
 msgstr "Wyświetla informacyjne okno dialogowe"
 
-#: src/option.c:421
+#: src/option.c:429
 msgid "Display file selection dialog"
 msgstr "Wyświetla okno dialogowe wyboru pliku"
 
-#: src/option.c:428
+#: src/option.c:436
 msgid "Set the filename"
 msgstr "Ustawia nazwę pliku"
 
-#: src/option.c:429 src/option.c:747
+#: src/option.c:437 src/option.c:755
 msgid "FILENAME"
 msgstr "NAZWA-PLIKU"
 
-#: src/option.c:435
+#: src/option.c:443
 msgid "Allow multiple files to be selected"
 msgstr "Zezwala na wybieranie wielu plików"
 
-#: src/option.c:442
+#: src/option.c:450
 msgid "Activate directory-only selection"
 msgstr "Aktywuje wybór tylko katalogów"
 
-#: src/option.c:449
+#: src/option.c:457
 msgid "Activate save mode"
 msgstr "Aktywuje tryb awaryjny"
 
-#: src/option.c:456 src/option.c:525 src/option.c:1010
+#: src/option.c:464 src/option.c:533 src/option.c:1018
 msgid "Set output separator character"
 msgstr "Ustawia znak odstępu danych wyjściowych"
 
-#: src/option.c:457 src/option.c:526 src/option.c:1011
+#: src/option.c:465 src/option.c:534 src/option.c:1019
 msgid "SEPARATOR"
 msgstr "SEPARATOR"
 
-#: src/option.c:463
+#: src/option.c:471
 msgid "Set a filename filter"
 msgstr "Ustawia filtr na nazwy plików"
 
 #. Help for file-filter argument (name and patterns for file
 #. selection)
-#: src/option.c:466
+#: src/option.c:474
 msgid "NAME | PATTERN1 PATTERN2 ..."
 msgstr "NAZWA | WZÓR1 WZÓR2…"
 
-#: src/option.c:483
+#: src/option.c:491
 msgid "Display list dialog"
 msgstr "Wyświetla okno dialogowe listy"
 
-#: src/option.c:497
+#: src/option.c:505
 msgid "Set the column header"
 msgstr "Ustawia nagłówek kolumny"
 
-#: src/option.c:498
+#: src/option.c:506
 msgid "COLUMN"
 msgstr "KOLUMNA"
 
-#: src/option.c:504
+#: src/option.c:512
 msgid "Use check boxes for the first column"
 msgstr "Umieszcza przełączniki w pierwszej kolumnie"
 
-#: src/option.c:511
+#: src/option.c:519
 msgid "Use radio buttons for the first column"
 msgstr "Umieszcza przyciski radiowe w pierwszej kolumnie"
 
-#: src/option.c:518
+#: src/option.c:526
 msgid "Use an image for the first column"
 msgstr "Umieszcza obraz w pierwszej kolumnie"
 
-#: src/option.c:532
+#: src/option.c:540
 msgid "Allow multiple rows to be selected"
 msgstr "Zezwala na wybieranie wielu wierszy"
 
-#: src/option.c:539 src/option.c:753
+#: src/option.c:547 src/option.c:761
 msgid "Allow changes to text"
 msgstr "Zezwala na wprowadzanie zmian w tekście"
 
-#: src/option.c:546
+#: src/option.c:554
 msgid ""
 "Print a specific column (Default is 1. 'ALL' can be used to print all "
 "columns)"
@@ -320,97 +318,97 @@ msgstr ""
 "wszystkie kolumny)"
 
 #. Column index number to print out on a list dialog
-#: src/option.c:549 src/option.c:556
+#: src/option.c:557 src/option.c:564
 msgid "NUMBER"
 msgstr "NUMER"
 
-#: src/option.c:555
+#: src/option.c:563
 msgid "Hide a specific column"
 msgstr "Ukrywa podaną kolumnę"
 
-#: src/option.c:562
+#: src/option.c:570
 msgid "Hide the column headers"
 msgstr "Ukrywa nagłówki kolumn"
 
-#: src/option.c:579
+#: src/option.c:587
 msgid "Display notification"
 msgstr "Wyświetla powiadomienie"
 
-#: src/option.c:586
+#: src/option.c:594
 msgid "Set the notification text"
 msgstr "Ustawia tekst powiadomienia"
 
-#: src/option.c:600
+#: src/option.c:608
 msgid "Listen for commands on stdin"
 msgstr "Oczekuje na polecenia ze standardowego wejścia"
 
-#: src/option.c:617
+#: src/option.c:625
 msgid "Display progress indication dialog"
 msgstr "Wyświetla okno dialogowe z paskiem postępu"
 
-#: src/option.c:631
+#: src/option.c:639
 msgid "Set initial percentage"
 msgstr "Ustawia początkową wartość w procentach"
 
-#: src/option.c:632
+#: src/option.c:640
 msgid "PERCENTAGE"
 msgstr "PROCENT"
 
-#: src/option.c:638
+#: src/option.c:646
 msgid "Pulsate progress bar"
 msgstr "Odbijający się prostokąt w pasku stanu"
 
-#: src/option.c:646
+#: src/option.c:654
 #, no-c-format
 msgid "Dismiss the dialog when 100% has been reached"
 msgstr "Zamknięcie okna po osiągnięciu 100%"
 
-#: src/option.c:653
+#: src/option.c:661
 msgid "Kill parent process if Cancel button is pressed"
 msgstr "Kończy proces nadrzędny w przypadku naciśnięcia przycisku Anuluj"
 
-#: src/option.c:660
+#: src/option.c:668
 msgid "Hide Cancel button"
 msgstr "Ukrywa przycisk Anuluj"
 
-#: src/option.c:668
+#: src/option.c:676
 #, no-c-format
 msgid "Estimate when progress will reach 100%"
 msgstr "Szacuje, kiedy postęp osiągnie 100%"
 
-#: src/option.c:678
+#: src/option.c:686
 msgid "Display question dialog"
 msgstr "Wyświetla okno dialogowe z pytaniem"
 
-#: src/option.c:713
+#: src/option.c:721
 msgid "Give Cancel button focus by default"
 msgstr "Domyślnie aktywuje przycisk Anuluj"
 
-#: src/option.c:729
+#: src/option.c:737
 msgid "Suppress OK and Cancel buttons"
 msgstr "Bez przycisków OK i Anuluj"
 
-#: src/option.c:739
+#: src/option.c:747
 msgid "Display text information dialog"
 msgstr "Wyświetla okno dialogowe z ramką tekstową"
 
-#: src/option.c:746
+#: src/option.c:754
 msgid "Open file"
 msgstr "Otwiera plik"
 
-#: src/option.c:760
+#: src/option.c:768
 msgid "Set the text font"
 msgstr "Ustawia czcionkę tekstu"
 
-#: src/option.c:767
+#: src/option.c:775
 msgid "Enable an I read and agree checkbox"
 msgstr "Włącza pole wyboru „Przeczytałam i zgadzam się”"
 
-#: src/option.c:775
+#: src/option.c:783
 msgid "Enable HTML support"
 msgstr "Włącza obsługę HTML"
 
-#: src/option.c:782
+#: src/option.c:790
 msgid ""
 "Do not enable user interaction with the WebView. Only works if you use --"
 "html option"
@@ -418,152 +416,157 @@ msgstr ""
 "Nie włącza interakcji użytkownika za pomocą WebView. Działa tylko, jeśli "
 "użyto opcji --html"
 
-#: src/option.c:790
+#: src/option.c:798
 msgid "Set an URL instead of a file. Only works if you use --html option"
 msgstr ""
 "Ustawia adres URL zamiast pliku. Działa tylko, jeśli użyto opcji --html"
 
-#: src/option.c:792
+#: src/option.c:800
 msgid "URL"
 msgstr "Adres URL"
 
-#: src/option.c:799
+#: src/option.c:807
 msgid "Auto scroll the text to the end. Only when text is captured from stdin"
 msgstr ""
 "Automatyczne przewijanie tekstu do końca. Tylko, kiedy tekst jest "
 "przechwytywany ze standardowego wejścia"
 
-#: src/option.c:810
+#: src/option.c:818
 msgid "Display warning dialog"
 msgstr "Wyświetla okno dialogowe z ostrzeżeniem"
 
-#: src/option.c:857
+#: src/option.c:865
 msgid "Display scale dialog"
 msgstr "Wyświetla okno dialogowe z podziałką"
 
-#: src/option.c:871
+#: src/option.c:879
 msgid "Set initial value"
 msgstr "Ustawia wartość początkową"
 
-#: src/option.c:872 src/option.c:879 src/option.c:886 src/option.c:893
-#: src/option.c:1052
+#: src/option.c:880 src/option.c:887 src/option.c:894 src/option.c:901
+#: src/option.c:1067
 msgid "VALUE"
 msgstr "WARTOŚĆ"
 
-#: src/option.c:878
+#: src/option.c:886
 msgid "Set minimum value"
 msgstr "Ustawia wartość minimalną"
 
-#: src/option.c:885
+#: src/option.c:893
 msgid "Set maximum value"
 msgstr "Ustawia wartość maksymalną"
 
-#: src/option.c:892
+#: src/option.c:900
 msgid "Set step size"
 msgstr "Ustawia rozmiar kroku"
 
-#: src/option.c:899
+#: src/option.c:907
 msgid "Print partial values"
 msgstr "Wyświetla wartości częściowe"
 
-#: src/option.c:906
+#: src/option.c:914
 msgid "Hide value"
 msgstr "Ukrywa wartość"
 
-#: src/option.c:916
+#: src/option.c:924
 msgid "Display forms dialog"
 msgstr "Wyświetla okno formularzy"
 
-#: src/option.c:923
+#: src/option.c:931
 msgid "Add a new Entry in forms dialog"
 msgstr "Dodanie nowego wpisu w oknie formularzy"
 
-#: src/option.c:924 src/option.c:931 src/option.c:938
+#: src/option.c:932 src/option.c:939 src/option.c:946
 msgid "Field name"
 msgstr "Nazwa pola"
 
-#: src/option.c:930
+#: src/option.c:938
 msgid "Add a new Password Entry in forms dialog"
 msgstr "Dodanie nowego wpisu hasła w oknie formularzy"
 
-#: src/option.c:937
+#: src/option.c:945
 msgid "Add a new multi-line entry in forms dialog (Since: 4.2)"
 msgstr ""
 "Dodanie nowego wielowierszowego wpisu w oknie formularzy (od wersji: 4.2)"
 
-#: src/option.c:944
+#: src/option.c:952
 msgid "Add a new Calendar in forms dialog"
 msgstr "Dodanie nowego kalendarza w oknie formularzy"
 
-#: src/option.c:945
+#: src/option.c:953
 msgid "Calendar field name"
 msgstr "Nazwa pola kalendarza"
 
-#: src/option.c:951
+#: src/option.c:959
 msgid "Add a new List in forms dialog"
 msgstr "Dodanie nowej listy w oknie formularzy"
 
-#: src/option.c:952
+#: src/option.c:960
 msgid "List field and header name"
 msgstr "Nazwa pola i nagłówka listy"
 
-#: src/option.c:958
+#: src/option.c:966
 msgid "List of values for List"
 msgstr "Lista wartości dla listy"
 
-#: src/option.c:959 src/option.c:966 src/option.c:980
+#: src/option.c:967 src/option.c:974 src/option.c:988
 msgid "List of values separated by |"
 msgstr "Lista wartości oddzielanych |"
 
-#: src/option.c:965
+#: src/option.c:973
 msgid "List of values for columns"
 msgstr "Lista wartości dla kolumn"
 
-#: src/option.c:972
+#: src/option.c:980
 msgid "Add a new combo box in forms dialog"
 msgstr "Dodanie nowego pola rozwijanego w oknie formularzy"
 
-#: src/option.c:973
+#: src/option.c:981
 msgid "Combo box field name"
 msgstr "Nazwa pola rozwijanego"
 
-#: src/option.c:979
+#: src/option.c:987
 msgid "List of values for combo box"
 msgstr "Lista wartości dla pola rozwijanego"
 
-#: src/option.c:996
+#: src/option.c:1004
 msgid "Show the columns header"
 msgstr "Wyświetla nagłówek kolumny"
 
-#: src/option.c:1027
+#: src/option.c:1035
 msgid "Display password dialog"
 msgstr "Wyświetla okno dialogowe hasła"
 
-#: src/option.c:1034
+#: src/option.c:1042
 msgid "Display the username option"
 msgstr "Wyświetla opcję nazwy użytkownika"
 
-#: src/option.c:1044
+#: src/option.c:1049
+msgid "Set the dialog text (Since: 4.4)"
+msgstr "Ustawia tekst w oknie dialogowym (Od: 4.4)"
+
+#: src/option.c:1059
 msgid "Display color selection dialog"
 msgstr "Wyświetla okno dialogowe wyboru koloru"
 
-#: src/option.c:1051
+#: src/option.c:1066
 msgid "Set the color"
 msgstr "Ustawia kolor"
 
-#: src/option.c:1058
+#: src/option.c:1073
 msgid "Show the palette"
 msgstr "Wyświetla paletę"
 
-#: src/option.c:1068
+#: src/option.c:1083
 msgid "About zenity"
 msgstr "O programie Zenity"
 
-#: src/option.c:1075
+#: src/option.c:1090
 msgid "Print version"
 msgstr "Wyświetla wersję programu"
 
-#: src/option.c:1086
+#: src/option.c:1101
+#, c-format
 msgid ""
 "Warning: --icon-name is deprecated and will be removed in a future version "
 "of zenity; Treating as --icon.\n"
@@ -571,7 +574,8 @@ msgstr ""
 "Ostrzeżenie: --icon-name jest przestarzałe i zostanie usunięte w przyszłej "
 "wersji Zenity, traktowanie jako --icon.\n"
 
-#: src/option.c:1093
+#: src/option.c:1108
+#, c-format
 msgid ""
 "Warning: --window-icon is deprecated and will be removed in a future version "
 "of zenity; Treating as --icon.\n"
@@ -579,7 +583,8 @@ msgstr ""
 "Ostrzeżenie: --window-icon jest przestarzałe i zostanie usunięte w przyszłej "
 "wersji Zenity, traktowanie jako --icon.\n"
 
-#: src/option.c:1100
+#: src/option.c:1115
+#, c-format
 msgid ""
 "Warning: --confirm-overwrite is deprecated and will be removed in a future "
 "version of zenity. Ignoring.\n"
@@ -587,7 +592,8 @@ msgstr ""
 "Ostrzeżenie: --confirm-overwrite jest przestarzałe i zostanie usunięte "
 "w przyszłej wersji Zenity. Ignorowanie.\n"
 
-#: src/option.c:1107
+#: src/option.c:1122
+#, c-format
 msgid ""
 "Warning: --attach is deprecated and will be removed in a future version of "
 "zenity. Ignoring.\n"
@@ -595,7 +601,8 @@ msgstr ""
 "Ostrzeżenie: --attach jest przestarzałe i zostanie usunięte w przyszłej "
 "wersji Zenity. Ignorowanie.\n"
 
-#: src/option.c:1114
+#: src/option.c:1129
+#, c-format
 msgid ""
 "Warning: --hint is deprecated and will be removed in a future version of "
 "zenity. Ignoring.\n"
@@ -603,154 +610,165 @@ msgstr ""
 "Ostrzeżenie: --hint jest przestarzałe i zostanie usunięte w przyszłej wersji "
 "Zenity. Ignorowanie.\n"
 
-#: src/option.c:2037
+#: src/option.c:1452
+#, c-format
+msgid ""
+"Warning: the application ID passed to --app-id is not valid. Falling back to "
+"the default generic ID.\n"
+msgstr ""
+"Ostrzeżenie: Identyfikator aplikacji przekazany do --app-id jest "
+"nieprawidłowy. Awaryjnie użyto domyślnego, ogólnego identyfikatora.\n"
+
+#: src/option.c:2062
 msgid "General options"
 msgstr "Opcje ogólne"
 
-#: src/option.c:2038
+#: src/option.c:2063
 msgid "Show general options"
 msgstr "Wyświetla opcje ogólne"
 
-#: src/option.c:2050
+#: src/option.c:2075
 msgid "Calendar options"
 msgstr "Opcje okna kalendarza"
 
-#: src/option.c:2051
+#: src/option.c:2076
 msgid "Show calendar options"
 msgstr "Wyświetla opcje okna kalendarza"
 
-#: src/option.c:2063
+#: src/option.c:2088
 msgid "Text entry options"
 msgstr "Opcje okna wprowadzania tekstu"
 
-#: src/option.c:2064
+#: src/option.c:2089
 msgid "Show text entry options"
 msgstr "Wyświetla opcje okna wprowadzania tekstu"
 
-#: src/option.c:2076
+#: src/option.c:2101
 msgid "Error options"
 msgstr "Opcje okna z komunikatem o błędzie"
 
-#: src/option.c:2076
+#: src/option.c:2101
 msgid "Show error options"
 msgstr "Wyświetla opcje okna z komunikatem o błędzie"
 
-#: src/option.c:2086
+#: src/option.c:2111
 msgid "Info options"
 msgstr "Opcje okna informacyjnego"
 
-#: src/option.c:2086
+#: src/option.c:2111
 msgid "Show info options"
 msgstr "Wyświetla opcje okna informacyjnego"
 
-#: src/option.c:2096
+#: src/option.c:2121
 msgid "File selection options"
 msgstr "Opcje okna wyboru pliku"
 
-#: src/option.c:2097
+#: src/option.c:2122
 msgid "Show file selection options"
 msgstr "Wyświetla opcje okna wyboru pliku"
 
-#: src/option.c:2109
+#: src/option.c:2134
 msgid "List options"
 msgstr "Opcje okna listy"
 
-#: src/option.c:2109
+#: src/option.c:2134
 msgid "Show list options"
 msgstr "Wyświetla opcje okna listy"
 
-#: src/option.c:2119
+#: src/option.c:2144
 msgid "Notification options"
 msgstr "Opcje powiadomienia"
 
-#: src/option.c:2120
+#: src/option.c:2145
 msgid "Show notification options"
 msgstr "Wyświetla opcje powiadomienia"
 
-#: src/option.c:2133
+#: src/option.c:2158
 msgid "Progress options"
 msgstr "Opcje okna paska postępu"
 
-#: src/option.c:2134
+#: src/option.c:2159
 msgid "Show progress options"
 msgstr "Wyświetla opcje okna paska postępu"
 
-#: src/option.c:2146
+#: src/option.c:2171
 msgid "Question options"
 msgstr "Opcje okna pytania"
 
-#: src/option.c:2147
+#: src/option.c:2172
 msgid "Show question options"
 msgstr "Wyświetla opcje okna pytania"
 
-#: src/option.c:2159
+#: src/option.c:2184
 msgid "Warning options"
 msgstr "Opcje okna ostrzeżeń"
 
-#: src/option.c:2160
+#: src/option.c:2185
 msgid "Show warning options"
 msgstr "Wyświetla opcje okna ostrzeżeń"
 
-#: src/option.c:2172
+#: src/option.c:2197
 msgid "Scale options"
 msgstr "Opcje podziałki"
 
-#: src/option.c:2172
+#: src/option.c:2197
 msgid "Show scale options"
 msgstr "Wyświetla opcje podziałki"
 
-#: src/option.c:2182
+#: src/option.c:2207
 msgid "Text information options"
 msgstr "Opcje okna informacji tekstowych"
 
-#: src/option.c:2183
+#: src/option.c:2208
 msgid "Show text information options"
 msgstr "Wyświetla opcje okna informacji tekstowych"
 
-#: src/option.c:2195
+#: src/option.c:2220
 msgid "Color selection options"
 msgstr "Opcje wyboru koloru"
 
-#: src/option.c:2196
+#: src/option.c:2221
 msgid "Show color selection options"
 msgstr "Wyświetla opcje wyboru koloru"
 
-#: src/option.c:2208
+#: src/option.c:2233
 msgid "Password dialog options"
 msgstr "Opcje okna dialogowego hasła"
 
-#: src/option.c:2209
+#: src/option.c:2234
 msgid "Show password dialog options"
 msgstr "Wyświetla opcje okna dialogowego hasła"
 
-#: src/option.c:2221
+#: src/option.c:2246
 msgid "Forms dialog options"
 msgstr "Opcje okna formularzy"
 
-#: src/option.c:2222
+#: src/option.c:2247
 msgid "Show forms dialog options"
 msgstr "Wyświetla opcje okna formularzy"
 
-#: src/option.c:2234
+#: src/option.c:2259
 msgid "Miscellaneous options"
 msgstr "Różne opcje"
 
-#: src/option.c:2235
+#: src/option.c:2260
 msgid "Show miscellaneous options"
 msgstr "Wyświetla różne opcje"
 
-#: src/option.c:2258
+#: src/option.c:2283
+#, c-format
 msgid ""
 "This option is not available. Please see --help for all possible usages.\n"
 msgstr ""
 "Ta opcja nie jest dostępna. Opcja --help wyświetli wszystkie możliwości.\n"
 
-#: src/option.c:2263
+#: src/option.c:2288
 #, c-format
 msgid "--%s is not supported for this dialog\n"
 msgstr "Opcja --%s nie jest obsługiwana przez to okno dialogowe\n"
 
-#: src/option.c:2267
+#: src/option.c:2292
+#, c-format
 msgid "Two or more dialog options specified\n"
 msgstr "Podano więcej niż jedną opcję okna dialogowego\n"
 
@@ -761,11 +779,11 @@ msgstr "Proszę wprowadzić nazwę użytkownika i hasło"
 #. Add the username label and entry and increment the row for the
 #. * password entry so it will be added below the username.
 #.
-#: src/password.c:90
+#: src/password.c:95
 msgid "Username:"
 msgstr "Nazwa użytkownika:"
 
-#: src/password.c:105
+#: src/password.c:110
 msgid "Password:"
 msgstr "Hasło:"
 
@@ -774,23 +792,38 @@ msgstr "Hasło:"
 msgid "Time remaining: %lu:%02lu:%02lu"
 msgstr "Pozostały czas: %lu∶%02lu∶%02lu"
 
+#: src/progress.c:352 src/zenity.ui:15 src/zenity.ui:116 src/zenity.ui:138
+#: src/zenity.ui:189 src/zenity.ui:268 src/zenity.ui:435 src/zenity.ui:512
+msgid "_Cancel"
+msgstr "_Anuluj"
+
+#: src/progress.c:356 src/zenity.ui:16 src/zenity.ui:122 src/zenity.ui:139
+#: src/zenity.ui:190 src/zenity.ui:228 src/zenity.ui:269 src/zenity.ui:329
+#: src/zenity.ui:436 src/zenity.ui:475 src/zenity.ui:513
+msgid "_OK"
+msgstr "_OK"
+
 #. Translators: do not translate tokens starting with '--'; these
 #. * are command-line options which are not translatable.
 #.
 #: src/progress.c:373
+#, c-format
 msgid ""
 "Combining the options --auto-close and --percentage=100 is not supported.\n"
 msgstr "Łączenie opcji --auto-close i --percentage=100 jest nieobsługiwane.\n"
 
 #: src/scale.c:62
+#, c-format
 msgid "Maximum value must be greater than minimum value.\n"
 msgstr "Wartość maksymalna musi być większa od minimalnej.\n"
 
 #: src/scale.c:70
+#, c-format
 msgid "Value out of range.\n"
 msgstr "Wartość poza zakresem.\n"
 
 #: src/tree.c:57
+#, c-format
 msgid ""
 "Warning: --mid-search is deprecated and will be removed in a future version "
 "of zenity. Ignoring.\n"
@@ -798,13 +831,15 @@ msgstr ""
 "Ostrzeżenie: --mid-search jest przestarzałe i zostanie usunięte w przyszłej "
 "wersji Zenity. Ignorowanie.\n"
 
-#: src/tree.c:263
+#: src/tree.c:267
+#, c-format
 msgid "No column titles specified for List dialog.\n"
 msgstr "Nie podano tytułów kolumn dla okna dialogowego listy.\n"
 
 #. Translators: --checklist and --radiolist should not be translated
 #. * (command-line options).
-#: src/tree.c:272
+#: src/tree.c:276
+#, c-format
 msgid ""
 "Insufficient columns specified for List dialog (at least 2 are required for "
 "--checklist or --radiolist).\n"
@@ -812,7 +847,8 @@ msgstr ""
 "Podano niewystarczającą liczbę kolumn dla okna dialogowego listy (wymagane "
 "są co najmniej dwie dla --checklist lub --radiolist).\n"
 
-#: src/tree.c:280
+#: src/tree.c:284
+#, c-format
 msgid "You should use only one List dialog type.\n"
 msgstr "Należy używać tylko jednego rodzaju okna dialogowego listy.\n"
 
@@ -829,78 +865,78 @@ msgstr "Dopasowanie wartości podziałki"
 msgid "Text View"
 msgstr "Okno tekstowe"
 
-#: src/zenity.ui:84
+#: src/zenity.ui:134
 msgid "Calendar selection"
 msgstr "Wybór daty z kalendarza"
 
-#: src/zenity.ui:105
+#: src/zenity.ui:155
 msgid "Select a date from below."
 msgstr "Proszę wybrać datę poniżej."
 
-#: src/zenity.ui:115
+#: src/zenity.ui:165
 msgid "C_alendar:"
 msgstr "_Kalendarz:"
 
-#: src/zenity.ui:120
+#: src/zenity.ui:170
 msgid "Calendar"
 msgstr "Kalendarz"
 
-#: src/zenity.ui:135
+#: src/zenity.ui:185
 msgid "Add a new entry"
 msgstr "Dodanie nowego wpisu"
 
-#: src/zenity.ui:160
+#: src/zenity.ui:210
 msgid "_Enter new text:"
 msgstr "_Nowy tekst:"
 
-#: src/zenity.ui:174
+#: src/zenity.ui:224
 msgid "Error"
 msgstr "Błąd"
 
-#: src/zenity.ui:203
+#: src/zenity.ui:253
 msgid "An error has occurred."
 msgstr "Wystąpił błąd."
 
-#: src/zenity.ui:265
+#: src/zenity.ui:315
 msgid "Forms dialog"
 msgstr "Okno formularzy"
 
-#: src/zenity.ui:275
+#: src/zenity.ui:325
 msgid "Information"
 msgstr "Informacja"
 
-#: src/zenity.ui:302
+#: src/zenity.ui:352
 msgid "All updates are complete."
 msgstr "Ukończono wszystkie aktualizacje."
 
-#: src/zenity.ui:312
+#: src/zenity.ui:362
 msgid "Progress"
 msgstr "Postęp"
 
-#: src/zenity.ui:324
+#: src/zenity.ui:374
 msgid "Running..."
 msgstr "Uruchamianie…"
 
-#: src/zenity.ui:346
+#: src/zenity.ui:396
 msgid "Question"
 msgstr "Pytanie"
 
-#: src/zenity.ui:368 src/zenity.ui:448
+#: src/zenity.ui:418 src/zenity.ui:498
 msgid "Are you sure you want to proceed?"
 msgstr "Na pewno kontynuować?"
 
-#: src/zenity.ui:378
+#: src/zenity.ui:428
 msgid "Select items from the list"
 msgstr "Wybór elementów z listy"
 
-#: src/zenity.ui:409
+#: src/zenity.ui:459
 msgid "Select items from the list below."
 msgstr "Proszę wybrać elementy z poniższej listy."
 
-#: src/zenity.ui:420
+#: src/zenity.ui:470
 msgid "Warning"
 msgstr "Ostrzeżenie"
 
-#: src/zenity.ui:485
+#: src/zenity.ui:535
 msgid "Type your password"
 msgstr "Proszę wprowadzić hasło"
