@@ -1,5 +1,5 @@
 project('zenity', 'c',
-  version: '4.4.beta',
+  version: '4.4.rc',
   meson_version: '>=1.1',
   license: 'LGPL-2.1-or-later',
   default_options: [ 'warning_level=2', 'werror=false', 'c_std=gnu11', ],

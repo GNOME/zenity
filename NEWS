@@ -1,3 +1,20 @@
+Zenity 4.4.rc
+  Changes and fixes since Zenity 4.4.beta:
+  - tree: Better manage lifetime of GIOChannel to avoid double shutdown()
+    (Logan Rathbone) (#2, !63)
+  - forms: Port lists to GtkColumnView (Logan Rathbone)
+  - forms: cal: Don't use deprecate properties and simplify date printing
+    (Logan Rathbone)
+  - forms: Fix typos that resulted in bugs (Logan Rathbone)
+  - help: Remove reference to WINDOWID env var in usage
+  - test: forms test shouldn't expect bugged stdout (Logan Rathbone)
+  - Minor code cleanups and meson modernization (Logan Rathbone)
+
+  Translation updates:
+  - Asier Saratsua Garmendia (eu)
+  - Gabriel Markowski (pl)
+  - Victor Dargallo (ca)
+
 Zenity 4.4.beta
   First beta release of Zenity 4.4.x. Note that after this release cycle, we
   will stop using even/odd-numbered minor versions and switch to more modern
